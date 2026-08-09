@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "deepseek-translate-vbook",
+    "slug": "deepseek-translate",
+    "name": "DeepSeek Translate Registry",
+    "author": "you",
+    "description": "Registry ca nhan cho plugin dich DeepSeek",
+    "version": 1
+  },
+  "data": [
+    {
+      "name": "DeepSeek Translate",
+      "author": "you",
+      "path": "THAY_BANG_LINK_RAW_CUA_plugin.zip",
+      "version": 1,
+      "source": "https://platform.deepseek.com/api_keys",
+      "icon": "THAY_BANG_LINK_RAW_CUA_icon.png",
+      "description": "Dich van ban bang DeepSeek API (nhap API Key rieng).",
+      "type": "translate",
+      "locale": "vi"
+    }
+  ]
+}
