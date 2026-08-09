@@ -11,7 +11,7 @@
     {
       "name": "DeepSeek Translate",
       "author": "you",
-      "path": "https://raw.githubusercontent.com/tuannguyen93-code/vbook-deepseek/main/plugin.zip,
+      "path": "https://raw.githubusercontent.com/tuannguyen93-code/vbook-deepseek/main/plugin.zip",
       "version": 1,
       "source": "https://platform.deepseek.com/api_keys",
       "icon": "https://raw.githubusercontent.com/tuannguyen93-code/vbook-deepseek/main/icon.png",
