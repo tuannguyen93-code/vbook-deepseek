@@ -11,10 +11,10 @@
     {
       "name": "DeepSeek Translate",
       "author": "you",
-      "path": "THAY_BANG_LINK_RAW_CUA_plugin.zip",
+      "path": "https://raw.githubusercontent.com/tuannguyen93-code/vbook-deepseek/main/plugin.zip,
       "version": 1,
       "source": "https://platform.deepseek.com/api_keys",
-      "icon": "THAY_BANG_LINK_RAW_CUA_icon.png",
+      "icon": "https://raw.githubusercontent.com/tuannguyen93-code/vbook-deepseek/main/icon.png",
       "description": "Dich van ban bang DeepSeek API (nhap API Key rieng).",
       "type": "translate",
       "locale": "vi"
